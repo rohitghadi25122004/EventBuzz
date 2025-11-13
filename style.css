@@ -1,0 +1,338 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #333;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: linear-gradient(45deg, #ff6f61, #ffcc00);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0; /* Ensure it starts from the left */
+    z-index: 1000;
+    margin-bottom:80px;
+}
+
+.navbar .logo {
+    font-size: 28px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #ffcc00;
+}
+
+.navbar h1 {
+    font-size: 16px; /* Adjust as needed */
+    color: white; /* Ensures visibility */
+    margin: 0;
+    padding: 0;
+    white-space: nowrap; /* Prevents line breaks */
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.search-bar input {
+    padding: 8px 15px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+}
+
+.search-bar button {
+    padding: 8px 15px;
+    background-color: #ff6f61;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.login-btn {
+    background-color: #ffcc00;
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    border-radius: 25px;
+    margin-left: 20px;
+}
+
+.login-btn:hover {
+    background-color: #ff6f61;
+}
+
+
+/* Hero Section */
+.hero {
+    height: 40vh;
+    background: linear-gradient(45deg, #0071fb, #d6cdcc);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    margin-top: 60px; /* To avoid overlap with navbar */
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-content p {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+}
+
+.explore-btn {
+    padding: 15px 30px;
+    background-color: #ffcc00;
+    border: none;
+    cursor: pointer;
+    font-size: 1.4rem;
+    color: white;
+    border-radius: 30px;
+}
+
+.explore-btn:hover {
+    background-color: #ff6f61;
+}
+
+/* Featured Events Section */
+.featured-events {
+    padding: 50px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.featured-events h2 {
+    font-size: 2.5rem;
+    color: #0071fb;
+    margin-bottom: 30px;
+}
+
+.event-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.event-card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 320px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+.event-card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.event-card h3 {
+    font-size: 1.8rem;
+    margin-top: 15px;
+}
+
+.event-card p {
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+.event-card .btn {
+    padding: 12px 25px;
+    background-color: #0071fb;
+    color: #fff;
+    border-radius: 10px;
+    margin-top: 15px;
+    display: inline-block;
+}
+
+.event-card .btn:hover {
+    background-color: #ff6f61;
+}
+
+/* Newsletter Section */
+.newsletter {
+    padding: 60px 20px;
+    background-color: #ff6f61;
+    color: #fff;
+    text-align: center;
+}
+
+.newsletter h2 {
+    font-size: 2.5rem;
+}
+
+.newsletter p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+.newsletter form {
+    margin-top: 30px;
+}
+
+.newsletter input {
+    padding: 12px;
+    width: 350px;
+    border: none;
+    border-radius: 25px;
+}
+
+.newsletter button {
+    padding: 12px 25px;
+    background-color: #ffcc00;
+    border: none;
+    cursor: pointer;
+    margin-left: 10px;
+    border-radius: 25px;
+}
+
+
+/* Footer */
+footer {
+  
+    padding: 15px 20px;
+    background-color: #333;
+    color: white;
+    text-align: center;
+   
+    width: 100%;
+    bottom: 0;
+    left: 0;
+}
+
+footer .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+    border-radius: 50px;
+}
+
+footer .footer-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer .footer-links a:hover {
+    color: #ffcc00;
+}
+
+footer .social-media a img {
+    width: 30px;
+    margin: 0 10px;
+}
+
+.footer-bottom {
+    margin-top:15px;
+    font-size: 0.9rem;
+    color: #bbb;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        position: absolute;
+        top: 60px; /* Height of the navbar */
+        left: 0;
+        background-color: #ff6f61;
+        width: 100%;
+        display: none; /* Hidden by default */
+        transition: max-height 0.3s ease;
+    }
+
+    .navbar ul.active {
+        display: flex;
+    }
+
+    .navbar .login-btn {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem; /* Responsive font size */
+    }
+
+    .hero-content p {
+        font-size: 1.2rem; /* Responsive font size */
+    }
+
+    .event-card {
+        width: 100%; /* Full width on small screens */
+    }
+
+    .newsletter input {
+        width: 80%; /* Responsive input width */
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar .logo {
+        font-size: 24px; /* Smaller logo size */
+    }
+
+    .hero-content h1 {
+        font-size: 2rem; /* Even smaller font size */
+    }
+
+    .hero-content p {
+        font-size: 1rem; /* Smaller font size */
+    }
+
+    .newsletter h2 {
+        font-size: 2rem; /* Responsive newsletter title */
+    }
+
+    .newsletter p {
+        font-size: 1rem; /* Responsive newsletter text */
+    }
+}

@@ -1,0 +1,37 @@
+DEBUGGING INSTRUCTIONS FOR CASHFREE PAYMENT INTEGRATION
+
+I've added comprehensive debugging to help track down the signature mismatch issue. Here's how to use it:
+
+1. Try making a payment through your system. The payment will likely still fail with the signature mismatch.
+
+2. After the payment attempt, check the log file at:
+   /Cashfree_payment_gateway/cashfree_debug.log
+
+3. This log file will contain detailed information about:
+   - The parameters received at each step
+   - The booking ID being passed through the system
+   - Multiple signature calculation attempts
+   - Which signature calculation method (if any) matches
+
+4. The most likely causes of signature mismatch are:
+   - The booking ID not being correctly passed between files (fixed in this update)
+   - Incorrect signature calculation method
+   - Mismatch between what Cashfree expects and what we're calculating
+
+5. Look for these specific issues in the log:
+   - Check if the "booking_id" is correctly passed to start.php
+   - Check which signature calculation method matches (if any)
+   - Check if any parameters are missing or malformed
+
+6. After analyzing the log, we can further refine the signature calculation 
+   to match exactly what Cashfree expects.
+
+FIXES ALREADY IMPLEMENTED:
+- Added user details (name, email, phone) to payment flow
+- Added comprehensive logging at each step
+- Enhanced signature verification with multiple methods
+- Improved error handling and validation
+
+If you're still experiencing issues after reviewing the logs, please share:
+- The FULL cashfree_debug.log file
+- The exact error message from Cashfree

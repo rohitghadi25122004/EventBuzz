@@ -1,0 +1,94 @@
+body {
+    /* background: linear-gradient(135deg, #ff6f61, #ffcc00); */
+    color: #333;
+    justify-content: center;
+    align-items: center;
+   
+  }
+  .form-container {
+      
+      margin-top:100px;
+      margin-left:380px;
+      width: 600px;
+      position: fixed;
+      padding: 20px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.9);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      position: relative;
+      margin-bottom:250px;
+  }
+
+  .form-container h2 {
+      text-align: center;
+      color: #ff6f61;
+      margin-bottom: 20px;
+  }
+
+  .form-container form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .form-container label {
+      margin-bottom: 8px;
+      font-weight: bold;
+  }
+
+  .form-container input,
+  .form-container textarea,
+  .form-container select {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+
+  .form-container button {
+      
+    padding: 10px 15px;
+    background: #ff6f61;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin:10px;
+    transition: background 0.3s ease;
+  }
+
+  .form-container button:hover {
+      background-color: #ffcc00; 
+
+      border-radius: 8px;
+      transition: all 0.3s ease-in-out;
+  }
+  #qrCodeField {
+    display: none;
+  }
+
+
+.button-wrapper {
+  display: flex;
+}
+
+.button-wrapper button {
+  padding: 10px 15px;
+  background: #ff6f61;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.button-wrapper button:hover {
+  background-color: #ffcc00;
+  border-radius: 8px;
+  transition: all 0.3s ease-in-out;
+}
+
+
+     

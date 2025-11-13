@@ -1,0 +1,108 @@
+[2025-03-19 17:58:06] ===== New Request Started =====
+[2025-03-19 17:58:06] Fetching event details for event: Marathon 2025
+[2025-03-19 17:58:06] Event details found: {"event_id":35,"name":"Marathon 2025","description":"A city-wide marathon for runners of all levels, featuring a 5K, 10K, and half-marathon course. Participants will receive race kits, medals, and refreshments at the finish line.","location":"City Stadium","image":"uploads\/marathon.jpg","created_by":8,"start_date":"2025-09-15","end_date":"2025-09-15","time":"05:30:00","is_payable":"not_payable","qr_code":"uploads\/qr_marathon.png","is_bookable":0}
+[2025-03-19 17:58:06] Confirm booking attempt for user_id: 19, event: Marathon 2025
+[2025-03-19 17:58:06] Duplicate booking token detected for user_id: 19
+[2025-03-19 17:58:06] ===== Request Ended =====
+[2025-03-19 17:58:15] ===== New Request Started =====
+[2025-03-19 17:58:15] Fetching event details for event: Marathon 2025
+[2025-03-19 17:58:15] Event details found: {"event_id":35,"name":"Marathon 2025","description":"A city-wide marathon for runners of all levels, featuring a 5K, 10K, and half-marathon course. Participants will receive race kits, medals, and refreshments at the finish line.","location":"City Stadium","image":"uploads\/marathon.jpg","created_by":8,"start_date":"2025-09-15","end_date":"2025-09-15","time":"05:30:00","is_payable":"not_payable","qr_code":"uploads\/qr_marathon.png","is_bookable":0}
+[2025-03-19 17:58:15] Confirm booking attempt for user_id: 19, event: Marathon 2025
+[2025-03-19 17:58:15] Duplicate booking token detected for user_id: 19
+[2025-03-19 17:58:15] ===== Request Ended =====
+[2025-03-19 18:01:39] ===== New Request Started =====
+[2025-03-19 18:01:39] Fetching event details for event: Marathon 2025
+[2025-03-19 18:01:39] Event details found: {"event_id":35,"name":"Marathon 2025","description":"A city-wide marathon for runners of all levels, featuring a 5K, 10K, and half-marathon course. Participants will receive race kits, medals, and refreshments at the finish line.","location":"City Stadium","image":"uploads\/marathon.jpg","created_by":8,"start_date":"2025-09-15","end_date":"2025-09-15","time":"05:30:00","is_payable":"not_payable","qr_code":"uploads\/qr_marathon.png","is_bookable":0}
+[2025-03-19 18:01:39] Confirm booking attempt for user_id: 19, event: Marathon 2025
+[2025-03-19 18:01:39] Duplicate booking token detected for user_id: 19
+[2025-03-19 18:01:39] ===== Request Ended =====
+[2025-03-19 18:01:47] ===== New Request Started =====
+[2025-03-19 18:01:47] Fetching event details for event: Marathon 2025
+[2025-03-19 18:01:47] Event details found: {"event_id":35,"name":"Marathon 2025","description":"A city-wide marathon for runners of all levels, featuring a 5K, 10K, and half-marathon course. Participants will receive race kits, medals, and refreshments at the finish line.","location":"City Stadium","image":"uploads\/marathon.jpg","created_by":8,"start_date":"2025-09-15","end_date":"2025-09-15","time":"05:30:00","is_payable":"not_payable","qr_code":"uploads\/qr_marathon.png","is_bookable":0}
+[2025-03-19 18:01:47] Confirm booking attempt for user_id: 19, event: Marathon 2025
+[2025-03-19 18:01:47] Duplicate booking token detected for user_id: 19
+[2025-03-19 18:01:47] ===== Request Ended =====
+[2025-03-19 18:03:28] ===== New Request Started =====
+[2025-03-19 18:03:28] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:03:28] Fetching event details for event: Marathon 2025
+[2025-03-19 18:03:28] Attempted booking for a non-bookable event: Marathon 2025
+[2025-03-19 18:03:28] Confirm booking attempt for user_id: 19, event: Marathon 2025
+[2025-03-19 18:03:28] Duplicate booking token detected for user_id: 19
+[2025-03-19 18:03:28] ===== Request Ended =====
+[2025-03-19 18:03:34] ===== New Request Started =====
+[2025-03-19 18:03:34] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:03:34] Fetching event details for event: Marathon 2025
+[2025-03-19 18:03:34] Attempted booking for a non-bookable event: Marathon 2025
+[2025-03-19 18:03:34] Confirm booking attempt for user_id: 19, event: Marathon 2025
+[2025-03-19 18:03:34] Duplicate booking token detected for user_id: 19
+[2025-03-19 18:03:34] ===== Request Ended =====
+[2025-03-19 18:03:40] ===== New Request Started =====
+[2025-03-19 18:03:40] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:03:40] Fetching event details for event: Marathon 2025
+[2025-03-19 18:03:40] Attempted booking for a non-bookable event: Marathon 2025
+[2025-03-19 18:03:40] Confirm booking attempt for user_id: 19, event: Marathon 2025
+[2025-03-19 18:03:40] Duplicate booking token detected for user_id: 19
+[2025-03-19 18:03:40] ===== Request Ended =====
+[2025-03-19 18:06:41] ===== New Request Started =====
+[2025-03-19 18:06:41] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:06:41] Confirm booking attempt for user_id: 19, event: Marathon 2025
+[2025-03-19 18:06:47] ===== New Request Started =====
+[2025-03-19 18:06:47] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:06:47] Confirm booking attempt for user_id: 19, event: Marathon 2025
+[2025-03-19 18:06:48] ===== New Request Started =====
+[2025-03-19 18:06:48] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:06:48] Confirm booking attempt for user_id: 19, event: Marathon 2025
+[2025-03-19 18:06:48] ===== New Request Started =====
+[2025-03-19 18:06:48] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:06:48] Confirm booking attempt for user_id: 19, event: Marathon 2025
+[2025-03-19 18:08:21] ===== New Request Started =====
+[2025-03-19 18:08:21] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:08:21] Confirm booking attempt for user_id: 19, event: Marathon 2025
+[2025-03-19 18:08:22] ===== New Request Started =====
+[2025-03-19 18:08:22] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:08:22] Confirm booking attempt for user_id: 19, event: Marathon 2025
+[2025-03-19 18:09:09] ===== New Request Started =====
+[2025-03-19 18:09:09] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:09:09] ===== Request Ended =====
+[2025-03-19 18:09:14] ===== New Request Started =====
+[2025-03-19 18:09:14] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:09:14] Fetching event details for event: Marathon 2025
+[2025-03-19 18:09:19] ===== New Request Started =====
+[2025-03-19 18:09:19] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:09:19] Fetching event details for event: Marathon 2025
+[2025-03-19 18:11:53] ===== New Request Started =====
+[2025-03-19 18:11:53] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:11:53] ===== Request Ended =====
+[2025-03-19 18:11:57] ===== New Request Started =====
+[2025-03-19 18:11:57] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:11:57] Fetching event details for event: genshin
+[2025-03-19 18:12:33] ===== New Request Started =====
+[2025-03-19 18:12:33] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:12:33] Fetching event details for event: genshin
+[2025-03-19 18:14:36] ===== New Request Started =====
+[2025-03-19 18:14:36] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:14:36] ===== Request Ended =====
+[2025-03-19 18:14:36] ===== New Request Started =====
+[2025-03-19 18:14:36] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:14:36] ===== Request Ended =====
+[2025-03-19 18:14:39] ===== New Request Started =====
+[2025-03-19 18:14:39] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:14:39] Fetching event details for event: genshin
+[2025-03-19 18:14:39] Event details found: {"event_id":43,"name":"genshin","description":"this is event\r\n","location":"kudal","image":"uploads\/check3.jpg","created_by":19,"start_date":"2025-03-20","end_date":"2025-03-29","time":"22:46:00","is_payable":"payable","qr_code":"uploads\/check.jpg","is_bookable":1}
+[2025-03-19 18:14:41] ===== New Request Started =====
+[2025-03-19 18:14:41] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:14:41] Confirm booking attempt for user_id: 19, event: genshin
+[2025-03-19 18:14:44] ===== New Request Started =====
+[2025-03-19 18:14:44] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:14:44] Fetching event details for event: genshin
+[2025-03-19 18:14:44] Event details found: {"event_id":43,"name":"genshin","description":"this is event\r\n","location":"kudal","image":"uploads\/check3.jpg","created_by":19,"start_date":"2025-03-20","end_date":"2025-03-29","time":"22:46:00","is_payable":"payable","qr_code":"uploads\/check.jpg","is_bookable":1}
+[2025-03-19 18:14:45] ===== New Request Started =====
+[2025-03-19 18:14:45] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:14:45] Confirm booking attempt for user_id: 19, event: genshin
+[2025-03-19 18:14:48] ===== New Request Started =====
+[2025-03-19 18:14:48] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:14:48] Fetching event details for event: genshin
+[2025-03-19 18:14:48] Event details found: {"event_id":43,"name":"genshin","description":"this is event\r\n","location":"kudal","image":"uploads\/check3.jpg","created_by":19,"start_date":"2025-03-20","end_date":"2025-03-29","time":"22:46:00","is_payable":"payable","qr_code":"uploads\/check.jpg","is_bookable":1}
+[2025-03-19 18:14:50] ===== New Request Started =====
+[2025-03-19 18:14:50] Current booking token: 77a1b461ec0373ce4be94df7b2bd0b6c2fbc95f54d08bbe344630616bb461f72
+[2025-03-19 18:14:50] Confirm booking attempt for user_id: 19, event: genshin

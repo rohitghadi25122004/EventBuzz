@@ -1,0 +1,470 @@
+[2025-03-28 21:26:49] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:26:49] [start.php:15] Payment start - received parameters:
+Array
+(
+    [event_name] => Room Battle
+    [event_id] => 46
+    [amount] => 220
+    [customer_name] => lucifer
+    [customer_email] => rohitghadi66@gmail.com
+    [customer_phone] => 9322285494
+)
+
+
+[2025-03-28 21:26:49] [start.php:20] Generated order ID EVENT-46-1743193609
+
+[2025-03-28 21:27:00] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:27:00] [request.php:21] Payment request - received form data:
+Array
+(
+    [appId] => TEST10500998ab744e3170a581f62b9889900501
+    [orderId] => EVENT-46-1743193609
+    [orderAmount] => 220
+    [orderCurrency] => INR
+    [EventName] => Room Battle
+    [event_id] => 46
+    [customerName] => lucifer
+    [customerEmail] => rohitghadi66@gmail.com
+    [customerPhone] => 9322285494
+    [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+    [notifyUrl] => 
+)
+
+
+[2025-03-28 21:27:00] [request.php:44] Signature calculation:
+Array
+(
+    [appId] => TEST10500998ab744e3170a581f62b9889900501
+    [orderId] => EVENT-46-1743193609
+    [orderAmount] => 220
+    [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+    [signatureData] => TEST10500998ab744e3170a581f62b9889900501EVENT-46-1743193609220http://localhost/mt/Cashfree_payment_gateway/checkout/response.phpTEST54f62a9b9eb57fa3e55af26ece6f3ef1dcbff9c6
+    [signature] => 967d8d9f8d4f565cb5a73ed8071dda2ab6d53d2f2c4c0cab33c8d85442be23c7
+)
+
+
+[2025-03-28 21:32:45] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:32:45] [start.php:14] Payment start - received parameters:
+Array
+(
+    [event_name] => Pubg
+    [event_id] => 49
+    [amount] => 200
+    [customer_name] => lucifer
+    [customer_email] => rohitghadi66@gmail.com
+    [customer_phone] => 9322285494
+)
+
+
+[2025-03-28 21:32:45] [start.php:19] Generated order ID ORDER-49-1743193965
+
+[2025-03-28 21:32:50] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:32:50] [request.php:21] Payment request - received form data:
+Array
+(
+    [appId] => TEST10500998ab744e3170a581f62b9889900501
+    [orderId] => ORDER-49-1743193965
+    [orderAmount] => 200
+    [orderCurrency] => INR
+    [EventName] => Pubg
+    [event_id] => 49
+    [customerName] => lucifer
+    [customerEmail] => rohitghadi66@gmail.com
+    [customerPhone] => 9322285494
+    [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+)
+
+
+[2025-03-28 21:32:50] [request.php:72] Signature calculation (using Cashfree standard method):
+Array
+(
+    [sorted_post_data] => Array
+        (
+            [appId] => TEST10500998ab744e3170a581f62b9889900501
+            [customerEmail] => rohitghadi66@gmail.com
+            [customerName] => lucifer
+            [customerPhone] => 9322285494
+            [orderAmount] => 200
+            [orderCurrency] => INR
+            [orderId] => ORDER-49-1743193965
+            [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+        )
+
+    [concatenated_data] => appIdTEST10500998ab744e3170a581f62b9889900501customerEmailrohitghadi66@gmail.comcustomerNamelucifercustomerPhone9322285494orderAmount200orderCurrencyINRorderIdORDER-49-1743193965returnUrlhttp://localhost/mt/Cashfree_payment_gateway/checkout/response.phpTEST54f62a9b9eb57fa3e55af26ece6f3ef1dcbff9c6
+    [signature_base64] => kTlTdO94rqsLDTGaHq2z8OaD64wbhUIjoQmw1FNimtg=
+)
+
+
+[2025-03-28 21:32:58] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:32:58] [response.php:22] Payment response - received data:
+Array
+(
+    [orderAmount] => 200
+    [orderId] => ORDER-49-1743193965
+    [paymentMode] => na
+    [referenceId] => 0
+    [signature] => hYQuaGWE62/WR4jqZulh1vbduwS0lOBMdVcmvA3sIIE=
+    [txMsg] => Validation Error - ERROR: Signature mismatch
+    [txStatus] => FAILED
+    [txTime] => 2025-03-29T02:02:57+05:30
+)
+
+
+[2025-03-28 21:32:58] [response.php:29] Extracted event_id from orderId 49
+
+[2025-03-28 21:32:58] [response.php:66] Signature verification:
+Array
+(
+    [method] => HMAC SHA256 with base64 encoding (matching request.php)
+    [data_for_signature] => orderAmount200orderIdORDER-49-1743193965paymentModenareferenceId0txMsgValidation Error - ERROR: Signature mismatchtxStatusFAILEDtxTime2025-03-29T02:02:57+05:30TEST54f62a9b9eb57fa3e55af26ece6f3ef1dcbff9c6
+    [computed_signature] => OxTMQHniieumR2a7TCiORPx7R/BeG+hDjmin0twcZu0=
+    [received_signature] => hYQuaGWE62/WR4jqZulh1vbduwS0lOBMdVcmvA3sIIE=
+    [matched] => 
+)
+
+
+[2025-03-28 21:32:58] [response.php:145] IMPORTANT: Signature mismatch detected!
+Array
+(
+    [expected] => OxTMQHniieumR2a7TCiORPx7R/BeG+hDjmin0twcZu0=
+    [received] => hYQuaGWE62/WR4jqZulh1vbduwS0lOBMdVcmvA3sIIE=
+)
+
+
+[2025-03-28 21:33:59] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:33:59] [start.php:15] Payment start - received parameters:
+Array
+(
+    [event_name] => Room Battle
+    [event_id] => 46
+    [amount] => 220
+    [customer_name] => lucifer
+    [customer_email] => rohitghadi66@gmail.com
+    [customer_phone] => 9322285494
+)
+
+
+[2025-03-28 21:33:59] [start.php:20] Generated order ID EVENT-46-1743194039
+
+[2025-03-28 21:34:08] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:34:08] [request.php:21] Payment request - received form data:
+Array
+(
+    [appId] => TEST10500998ab744e3170a581f62b9889900501
+    [orderId] => EVENT-46-1743194039
+    [orderAmount] => 220
+    [orderCurrency] => INR
+    [EventName] => Room Battle
+    [event_id] => 46
+    [customerName] => lucifer
+    [customerEmail] => rohitghadi66@gmail.com
+    [customerPhone] => 9322285494
+    [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+    [notifyUrl] => 
+)
+
+
+[2025-03-28 21:34:08] [request.php:72] Signature calculation (using Cashfree standard method):
+Array
+(
+    [sorted_post_data] => Array
+        (
+            [appId] => TEST10500998ab744e3170a581f62b9889900501
+            [customerEmail] => rohitghadi66@gmail.com
+            [customerName] => lucifer
+            [customerPhone] => 9322285494
+            [orderAmount] => 220
+            [orderCurrency] => INR
+            [orderId] => EVENT-46-1743194039
+            [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+        )
+
+    [concatenated_data] => appIdTEST10500998ab744e3170a581f62b9889900501customerEmailrohitghadi66@gmail.comcustomerNamelucifercustomerPhone9322285494orderAmount220orderCurrencyINRorderIdEVENT-46-1743194039returnUrlhttp://localhost/mt/Cashfree_payment_gateway/checkout/response.phpTEST54f62a9b9eb57fa3e55af26ece6f3ef1dcbff9c6
+    [signature_base64] => yXRf48DAnlqi88/Z6Bh8iBbPRH0kNjXl0LOWhufrpzQ=
+)
+
+
+[2025-03-28 21:37:52] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:37:52] [request.php:23] Payment request - received form data:
+Array
+(
+    [appId] => TEST10500998ab744e3170a581f62b9889900501
+    [orderId] => EVENT-46-1743194039
+    [orderAmount] => 220
+    [orderCurrency] => INR
+    [EventName] => Room Battle
+    [event_id] => 46
+    [customerName] => lucifer
+    [customerEmail] => rohitghadi66@gmail.com
+    [customerPhone] => 9322285494
+    [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+    [notifyUrl] => 
+)
+
+
+[2025-03-28 21:37:52] [request.php:71] Signature calculation (using Cashfree standard method):
+Array
+(
+    [sorted_post_data] => Array
+        (
+            [appId] => TEST10500998ab744e3170a581f62b9889900501
+            [customerEmail] => rohitghadi66@gmail.com
+            [customerName] => lucifer
+            [customerPhone] => 9322285494
+            [orderAmount] => 220
+            [orderCurrency] => INR
+            [orderId] => EVENT-46-1743194039
+            [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+        )
+
+    [concatenated_data] => appIdTEST10500998ab744e3170a581f62b9889900501customerEmailrohitghadi66@gmail.comcustomerNamelucifercustomerPhone9322285494orderAmount220orderCurrencyINRorderIdEVENT-46-1743194039returnUrlhttp://localhost/mt/Cashfree_payment_gateway/checkout/response.phpTEST54f62a9b9eb57fa3e55af26ece6f3ef1dcbff9c6
+    [signature_base64] => yXRf48DAnlqi88/Z6Bh8iBbPRH0kNjXl0LOWhufrpzQ=
+)
+
+
+[2025-03-28 21:38:46] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:38:46] [response.php:22] Payment response - received data:
+Array
+(
+    [orderAmount] => 220
+    [orderId] => EVENT-46-1743194039
+    [paymentMode] => na
+    [referenceId] => 0
+    [signature] => lSSetiZlqHAEY/ta/5dGGSb8faiQcBtAJL9gJe/U/Vc=
+    [txMsg] => Validation Error - ERROR: Signature mismatch
+    [txStatus] => FAILED
+    [txTime] => 2025-03-29T02:08:45+05:30
+)
+
+
+[2025-03-28 21:38:46] [response.php:29] Extracted event_id from orderId 46
+
+[2025-03-28 21:38:46] [response.php:65] Signature verification:
+Array
+(
+    [received_signature] => lSSetiZlqHAEY/ta/5dGGSb8faiQcBtAJL9gJe/U/Vc=
+    [computed_signature] => rkYh3jPcyBQBAapJPzoYEv5e9JALn1UlTodTWqXKth4=
+    [verification_data] => orderAmount220orderIdEVENT-46-1743194039paymentModenareferenceId0txMsgValidation Error - ERROR: Signature mismatchtxStatusFAILEDtxTime2025-03-29T02:08:45+05:30TEST54f62a9b9eb57fa3e55af26ece6f3ef1dcbff9c6
+    [match_result] => MISMATCH
+)
+
+
+[2025-03-28 21:38:46] [response.php:83] Alternative signature methods:
+Array
+(
+    [method2] => Array
+        (
+            [data] => EVENT-46-17431940392200FAILEDnaValidation Error - ERROR: Signature mismatch2025-03-29T02:08:45+05:30TEST54f62a9b9eb57fa3e55af26ece6f3ef1dcbff9c6
+            [computed] => a4de3dd5dee00704c133c9f8b2914bdaf49d497a6ae3d02b464e35130bd7cecd
+            [matches] => 
+        )
+
+    [method3] => Array
+        (
+            [data] => EVENT-46-17431940392200FAILEDTEST54f62a9b9eb57fa3e55af26ece6f3ef1dcbff9c6
+            [computed] => 5caf5b9aeb9ae8fba06758522d43ccd303d39c076740c09fdd6d1af26569834f
+            [matches] => 
+        )
+
+)
+
+
+[2025-03-28 21:38:53] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:38:53] [request.php:23] Payment request - received form data:
+Array
+(
+    [appId] => TEST10500998ab744e3170a581f62b9889900501
+    [orderId] => EVENT-46-1743194039
+    [orderAmount] => 220
+    [orderCurrency] => INR
+    [EventName] => Room Battle
+    [event_id] => 46
+    [customerName] => lucifer
+    [customerEmail] => rohitghadi66@gmail.com
+    [customerPhone] => 9322285494
+    [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+    [notifyUrl] => 
+)
+
+
+[2025-03-28 21:38:53] [request.php:71] Signature calculation (using Cashfree standard method):
+Array
+(
+    [sorted_post_data] => Array
+        (
+            [appId] => TEST10500998ab744e3170a581f62b9889900501
+            [customerEmail] => rohitghadi66@gmail.com
+            [customerName] => lucifer
+            [customerPhone] => 9322285494
+            [orderAmount] => 220
+            [orderCurrency] => INR
+            [orderId] => EVENT-46-1743194039
+            [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+        )
+
+    [concatenated_data] => appIdTEST10500998ab744e3170a581f62b9889900501customerEmailrohitghadi66@gmail.comcustomerNamelucifercustomerPhone9322285494orderAmount220orderCurrencyINRorderIdEVENT-46-1743194039returnUrlhttp://localhost/mt/Cashfree_payment_gateway/checkout/response.phpTEST54f62a9b9eb57fa3e55af26ece6f3ef1dcbff9c6
+    [signature_base64] => yXRf48DAnlqi88/Z6Bh8iBbPRH0kNjXl0LOWhufrpzQ=
+)
+
+
+[2025-03-28 21:39:39] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:39:39] [start.php:16] Payment start - ALL received parameters:
+Array
+(
+    [GET] => Array
+        (
+            [event_name] => Pubg
+            [event_id] => 49
+            [amount] => 200
+            [customer_name] => lucifer
+            [customer_email] => rohitghadi66@gmail.com
+            [customer_phone] => 9322285494
+        )
+
+    [POST] => Array
+        (
+        )
+
+    [REQUEST] => Array
+        (
+            [event_name] => Pubg
+            [event_id] => 49
+            [amount] => 200
+            [customer_name] => lucifer
+            [customer_email] => rohitghadi66@gmail.com
+            [customer_phone] => 9322285494
+        )
+
+)
+
+
+[2025-03-28 21:39:39] [start.php:25] Generated order ID EVENT-49-1743194379
+
+[2025-03-28 21:39:48] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:39:48] [request.php:23] Payment request - received form data:
+Array
+(
+    [appId] => TEST10500998ab744e3170a581f62b9889900501
+    [orderId] => EVENT-49-1743194379
+    [orderAmount] => 200
+    [orderCurrency] => INR
+    [EventName] => Pubg
+    [event_id] => 49
+    [customerName] => lucifer
+    [customerEmail] => rohitghadi66@gmail.com
+    [customerPhone] => 9322285494
+    [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+    [notifyUrl] => 
+)
+
+
+[2025-03-28 21:39:48] [request.php:71] Signature calculation (using Cashfree standard method):
+Array
+(
+    [sorted_post_data] => Array
+        (
+            [appId] => TEST10500998ab744e3170a581f62b9889900501
+            [customerEmail] => rohitghadi66@gmail.com
+            [customerName] => lucifer
+            [customerPhone] => 9322285494
+            [orderAmount] => 200
+            [orderCurrency] => INR
+            [orderId] => EVENT-49-1743194379
+            [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+        )
+
+    [concatenated_data] => appIdTEST10500998ab744e3170a581f62b9889900501customerEmailrohitghadi66@gmail.comcustomerNamelucifercustomerPhone9322285494orderAmount200orderCurrencyINRorderIdEVENT-49-1743194379returnUrlhttp://localhost/mt/Cashfree_payment_gateway/checkout/response.phpTEST54f62a9b9eb57fa3e55af26ece6f3ef1dcbff9c6
+    [signature_base64] => RjQFFAQ+AB2bRBeqHdjHTAcmnc4MV9xde4BXRtWS5AA=
+)
+
+
+[2025-03-28 21:44:13] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:44:13] [request.php:23] Payment request - received form data:
+Array
+(
+    [appId] => TEST10500998ab744e3170a581f62b9889900501
+    [orderId] => EVENT-49-1743194379
+    [orderAmount] => 200
+    [orderCurrency] => INR
+    [EventName] => Pubg
+    [event_id] => 49
+    [customerName] => lucifer
+    [customerEmail] => rohitghadi66@gmail.com
+    [customerPhone] => 9322285494
+    [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+    [notifyUrl] => 
+)
+
+
+[2025-03-28 21:44:13] [request.php:71] Signature calculation (using Cashfree standard method):
+Array
+(
+    [sorted_post_data] => Array
+        (
+            [appId] => TEST10500998ab744e3170a581f62b9889900501
+            [customerEmail] => rohitghadi66@gmail.com
+            [customerName] => lucifer
+            [customerPhone] => 9322285494
+            [orderAmount] => 200
+            [orderCurrency] => INR
+            [orderId] => EVENT-49-1743194379
+            [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+        )
+
+    [concatenated_data] => appIdTEST10500998ab744e3170a581f62b9889900501customerEmailrohitghadi66@gmail.comcustomerNamelucifercustomerPhone9322285494orderAmount200orderCurrencyINRorderIdEVENT-49-1743194379returnUrlhttp://localhost/mt/Cashfree_payment_gateway/checkout/response.phpTEST54f62a9b9eb57fa3e55af26ece6f3ef1dcbff9c6
+    [signature_base64] => RjQFFAQ+AB2bRBeqHdjHTAcmnc4MV9xde4BXRtWS5AA=
+)
+
+
+[2025-03-28 21:46:30] [payment_debug.php:26] Debug file initialized
+
+[2025-03-28 21:46:30] [request.php:23] Payment request - received form data:
+Array
+(
+    [appId] => TEST10500998ab744e3170a581f62b9889900501
+    [orderId] => EVENT-49-1743194379
+    [orderAmount] => 200
+    [orderCurrency] => INR
+    [EventName] => Pubg
+    [event_id] => 49
+    [customerName] => lucifer
+    [customerEmail] => rohitghadi66@gmail.com
+    [customerPhone] => 9322285494
+    [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+    [notifyUrl] => 
+)
+
+
+[2025-03-28 21:46:30] [request.php:68] Signature calculation (using Cashfree standard method):
+Array
+(
+    [sorted_post_data] => Array
+        (
+            [appId] => TEST10500998ab744e3170a581f62b9889900501
+            [customerEmail] => rohitghadi66@gmail.com
+            [customerName] => lucifer
+            [customerPhone] => 9322285494
+            [orderAmount] => 200
+            [orderCurrency] => INR
+            [orderId] => EVENT-49-1743194379
+            [returnUrl] => http://localhost/mt/Cashfree_payment_gateway/checkout/response.php
+        )
+
+    [concatenated_data] => appIdTEST10500998ab744e3170a581f62b9889900501customerEmailrohitghadi66@gmail.comcustomerNamelucifercustomerPhone9322285494orderAmount200orderCurrencyINRorderIdEVENT-49-1743194379returnUrlhttp://localhost/mt/Cashfree_payment_gateway/checkout/response.phpTEST54f62a9b9eb57fa3e55af26ece6f3ef1dcbff9c6
+    [signature_base64] => RjQFFAQ+AB2bRBeqHdjHTAcmnc4MV9xde4BXRtWS5AA=
+)
+
+
